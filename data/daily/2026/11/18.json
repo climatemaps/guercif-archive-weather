@@ -1,18 +1,18 @@
 {
   "date": "2026-11-18",
   "weather_code": 2,
-  "temp_max": 26.8,
-  "temp_min": 13.6,
-  "temp_mean": 19.6,
+  "temp_max": 27.3,
+  "temp_min": 14.1,
+  "temp_mean": 20.1,
   "precipitation": 0,
-  "sunshine": 36000,
+  "sunshine": 34589.42,
   "wind_speed_max": 18.7,
   "sunrise": "2026-11-18T06:49",
   "sunset": "2026-11-18T17:07",
-  "sunshine_duration_seconds": 36000,
-  "sunshine_duration_minutes": 600,
+  "sunshine_duration_seconds": 34589.42,
+  "sunshine_duration_minutes": 576,
   "estimated_daily_sunshine_minutes": 615,
   "estimated_daily_sunshine": "10 h 15 min",
-  "sunshine_difference_minutes": 15,
-  "sunshine_consistency": "Bon"
+  "sunshine_difference_minutes": 39,
+  "sunshine_consistency": "Faible"
 }

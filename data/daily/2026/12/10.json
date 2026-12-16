@@ -1,18 +1,18 @@
 {
   "date": "2026-12-10",
   "weather_code": 0,
-  "temp_max": 15.2,
-  "temp_min": 2.4,
-  "temp_mean": 8.2,
+  "temp_max": 15.7,
+  "temp_min": 3,
+  "temp_mean": 8.7,
   "precipitation": 0,
-  "sunshine": 35190.84,
+  "sunshine": 33106.15,
   "wind_speed_max": 14.2,
   "sunrise": "2026-12-10T07:08",
   "sunset": "2026-12-10T17:04",
-  "sunshine_duration_seconds": 35190.84,
-  "sunshine_duration_minutes": 587,
+  "sunshine_duration_seconds": 33106.15,
+  "sunshine_duration_minutes": 552,
   "estimated_daily_sunshine_minutes": 600,
   "estimated_daily_sunshine": "10 h 00 min",
-  "sunshine_difference_minutes": 13,
-  "sunshine_consistency": "Bon"
+  "sunshine_difference_minutes": 48,
+  "sunshine_consistency": "Faible"
 }
